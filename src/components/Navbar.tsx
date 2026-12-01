@@ -18,7 +18,6 @@ const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
   const pathname = usePathname();
   const isHome = pathname === "/";
-  const isBackground = pathname === "/background";
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 20);
@@ -100,12 +99,15 @@ const Navbar = () => {
                 </Link>
               )
             )}
-            <Link
-              href="/background"
-              className={cn(navLinkClass, isBackground && "text-primary after:w-full")}
-            >
-              Background
-            </Link>
+            {isHome ? (
+              <button onClick={() => scrollToSection("background")} className={navLinkClass}>
+                Background
+              </button>
+            ) : (
+              <Link href="/#background" className={navLinkClass}>
+                Background
+              </Link>
+            )}
             {isHome ? (
               <button onClick={() => scrollToSection("contact")} className={navLinkClass}>
                 Contact
@@ -175,16 +177,22 @@ const Navbar = () => {
                   </Link>
                 )
               )}
-              <Link
-                href="/background"
-                className={cn(
-                  "text-foreground hover:text-primary transition-smooth text-left",
-                  isBackground && "text-primary"
-                )}
-                onClick={() => setIsMenuOpen(false)}
-              >
-                Background
-              </Link>
+              {isHome ? (
+                <button
+                  onClick={() => scrollToSection("background")}
+                  className="text-foreground hover:text-primary transition-smooth text-left"
+                >
+                  Background
+                </button>
+              ) : (
+                <Link
+                  href="/#background"
+                  className="text-foreground hover:text-primary transition-smooth text-left"
+                  onClick={() => setIsMenuOpen(false)}
+                >
+                  Background
+                </Link>
+              )}
               {isHome ? (
                 <button
                   onClick={() => scrollToSection("contact")}

@@ -27,7 +27,7 @@
 
 - 👯 I’m looking to collaborate on **Full-Stack Web Project**
 
-- 👨‍💻 All of my projects are available at [https://linnmyatmaung.me](https://linnmyatmaung.me)
+- 👨‍💻 All of my projects are available at [https://linnmyatmaung.vercel.app](https://linnmyatmaung.vercel.app)
 
 - 💬 Ask me about **Java, Spring Framework, Go, MySQL, HTML, CSS, JavaScript, JQuery, TypeScript, Angular, React, Vuejs**
 

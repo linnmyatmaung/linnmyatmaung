@@ -155,7 +155,6 @@ const Contact = () => {
               onSubmit={handleSubmit}
               action="https://api.web3forms.com/submit"
               method="POST"
-              data-netlify="false"
               className="space-y-6"
             >
               <input
